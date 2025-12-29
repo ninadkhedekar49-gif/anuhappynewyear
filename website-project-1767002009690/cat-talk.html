@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message from Meow! 💖</title>
+    <link rel="icon" href="https://i.ibb.co/L95H645/cat-happy.png" type="image/png">
+    <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-montserrat relative overflow-hidden min-h-screen flex flex-col items-center justify-center p-4 bg-gradient-to-br from-pink-300 via-purple-300 to-rose-400">
+
+    <!-- Romantic Background Overlays -->
+    <div class="background-overlay absolute inset-0 w-full h-full opacity-60 pointer-events-none"></div>
+
+    <!-- Background music -->
+    <audio id="cat-music" loop preload="auto">
+        <!-- Please replace with your cute background music file -->
+        <source src="audio/cute-music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <main class="relative z-10 text-center text-white p-6 md:p-10 bg-white bg-opacity-10 rounded-3xl shadow-xl backdrop-filter backdrop-blur-md border border-white border-opacity-30 max-w-lg w-full transform transition-all duration-500 ease-in-out">
+        
+        <div class="cat-container relative w-48 h-48 md:w-64 md:h-64 mx-auto mb-8 animate-float-bounce" id="cat-animation-container">
+            <img src="https://i.ibb.co/L95H645/cat-happy.png" alt="Talking Cat" class="w-full h-full object-contain rounded-full border-4 border-yellow-300 shadow-lg cat-image">
+            <div class="cat-mouth"></div>
+        </div>
+
+        <p id="cat-message" class="text-xl md:text-2xl font-light mb-8 italic drop-shadow-md">
+            Meow! Are you ready for something special?
+        </p>
+
+        <div id="cat-options" class="flex justify-center space-x-4 opacity-100 transition-opacity duration-500 ease-in-out">
+            <button id="yes-button" class="px-8 py-3 bg-gradient-to-r from-green-500 to-teal-600 hover:from-green-600 hover:to-teal-700 text-white font-bold rounded-full shadow-lg transform hover:scale-105 active:scale-95 transition-transform duration-300 button-pulse">
+                Yes! 💕
+            </button>
+            <button id="no-button" class="px-8 py-3 bg-gradient-to-r from-red-500 to-orange-600 hover:from-red-600 hover:to-orange-700 text-white font-bold rounded-full shadow-lg transform hover:scale-105 active:scale-95 transition-transform duration-300 button-pulse">
+                No 🐾
+            </button>
+        </div>
+
+        <div id="heart-explosion-container" class="heart-explosion-container hidden pointer-events-none"></div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeCatPage();
+        });
+    </script>
+</body>
+</html>

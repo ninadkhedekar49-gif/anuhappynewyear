@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be Mine? 💍</title>
+    <link rel="icon" href="https://i.ibb.co/L95H645/cat-happy.png" type="image/png">
+    <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-montserrat relative overflow-hidden min-h-screen flex flex-col items-center justify-center p-4 bg-gradient-to-br from-purple-400 via-indigo-400 to-blue-400">
+
+    <!-- Romantic Background Overlays -->
+    <div class="background-overlay absolute inset-0 w-full h-full opacity-60 pointer-events-none"></div>
+
+    <main class="relative z-10 text-center text-white p-6 md:p-10 bg-white bg-opacity-10 rounded-3xl shadow-xl backdrop-filter backdrop-blur-md border border-white border-opacity-30 max-w-lg w-full transform transition-all duration-500 ease-in-out">
+        
+        <h1 class="font-great-vibes text-5xl md:text-7xl mb-6 drop-shadow-lg text-yellow-200">My Dearest Love,</h1>
+        <p class="text-lg md:text-xl mb-8 font-light italic">
+            Every moment with you is a dream come true. You fill my life with joy, laughter, and endless warmth.
+            Today, I want to ask you something that will make our future even brighter, together forever.
+        </p>
+
+        <div class="w-full h-48 md:h-64 bg-black rounded-lg overflow-hidden mb-8 shadow-xl">
+            <!-- Please replace with your firecracker video file -->
+            <video id="firecracker-video" class="w-full h-full object-cover" controls playsinline autoplay muted loop>
+                <source src="video/firecrackers.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        
+        <p id="proposal-question" class="text-3xl md:text-4xl font-bold mb-8 drop-shadow-lg text-yellow-200">
+            Will you be mine, forever and always? 💍
+        </p>
+
+        <div id="proposal-options" class="flex justify-center space-x-4">
+            <button id="yes-proposal" class="px-8 py-3 bg-gradient-to-r from-green-500 to-teal-600 hover:from-green-600 hover:to-teal-700 text-white font-bold rounded-full shadow-lg transform hover:scale-105 active:scale-95 transition-transform duration-300 button-pulse">
+                Yes, I will! 💕
+            </button>
+            <button id="no-proposal" class="px-8 py-3 bg-gradient-to-r from-red-500 to-orange-600 hover:from-red-600 hover:to-orange-700 text-white font-bold rounded-full shadow-lg transform hover:scale-105 active:scale-95 transition-transform duration-300 button-pulse">
+                No 💔
+            </button>
+        </div>
+
+        <p id="proposal-response" class="hidden mt-8 text-2xl md:text-3xl font-great-vibes text-yellow-200 drop-shadow-lg scale-0 opacity-0 transition-all duration-1000 ease-out">
+            Awww! Cutie my baby gurl I love you the most my bbg >300000
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeProposalPage();
+        });
+    </script>
+</body>
+</html>
